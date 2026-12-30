@@ -1,0 +1,30 @@
+{
+  "name": "rock-paper-scissors",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "copy-wasm": "node scripts/copy-wasm.js",
+    "predev": "npm run copy-wasm",
+    "dev": "vite",
+    "prebuild": "npm run copy-wasm",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@mediapipe/tasks-vision": "^0.10.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.6"
+  },
+  "private": true,
+  "type": "module"
+}

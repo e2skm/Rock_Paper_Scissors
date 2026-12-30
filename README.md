@@ -1,59 +1,36 @@
-# Rock Paper Scissors Web Game
+# Rock Paper Scissors
 
-A responsive and interactive Rock Paper Scissors game built with HTML, CSS, and JavaScript. Play against the computer with persistent score tracking, auto-play mode, and keyboard shortcuts.
+Play against the computer with buttons, the keyboard, or **hand signs in front of your webcam**.
+Built with React, Vite and MediaPipe. [Live demo](https://e2skm.github.io/Rock_Paper_Scissors/)
 
-![Game Preview](https://img.shields.io/badge/Status-Live-brightgreen) 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow) 
-![CSS3](https://img.shields.io/badge/CSS3-Responsive-blue) 
-![HTML5](https://img.shields.io/badge/HTML5-Semantic-orange)
+## Features
+- Hand gesture mode (runs in the browser; video is never uploaded)
+- Endless, best of 3 and best of 5 games, with an end-of-game summary
+- Saved score (carries over from the earlier version), streaks and recent rounds
+- Auto play, sound toggle, keyboard shortcuts, mobile layout
 
-## 🎮 Features
+## Controls
+| Action | Key | Hand sign (hold it) |
+| --- | --- | --- |
+| Rock / Paper / Scissors | R / P / S | Fist / Open palm / Two fingers |
+| Reset score | Backspace | Point up |
+| End game | E | Thumb, index and little finger |
+| Yes / No in a prompt | Y / N | Thumbs up / Thumbs down |
+| Auto play | A | |
 
-- **Classic Gameplay**: Play Rock, Paper, Scissors against computer
-- **Score Persistence**: Wins, losses, and ties saved in localStorage
-- **Auto-Play Mode**: Watch the computer play against itself automatically
-- **Keyboard Shortcuts**: 
-  - `R` for Rock
-  - `P` for Paper  
-  - `S` for Scissors
-  - `A` for Auto-play toggle
-  - `Backspace` for reset score
-- **Mobile Responsive**: Optimized for all device sizes
-- **Visual Feedback**: Smooth animations and move displays
-- **Safe Reset**: Confirmation dialog before resetting scores
+Lower your hand between signs.
 
-## 🚀 Live Demo
+## Run it
+```bash
+npm install
+npm run dev     # http://localhost:5173
+npm test
+npm run build   # output in dist/
+```
+The camera only works on `https://` or `localhost`. The gesture model is downloaded from Google
+the first time gesture mode is turned on.
 
-[Play the Game](https://e2skm.github.io/Rock_Paper_Scissors/)
-
-## 🛠️ Technologies Used
-
-- **HTML5** - Semantic structure
-- **CSS3** - Responsive design with Flexbox/Grid
-- **JavaScript ES6+** - Game logic and interactivity
-- **Local Storage API** - Score persistence
-
-## 📁 Project Structure
-Rock_Paper_Scissors/
-├── Rock_Paper_Scissors.css
-├── Rock_Paper_Scissors.js
-├── images/
-│ ├── Rock-emoji.png
-│ ├── Paper-emoji.png
-│ └── Scissors-emoji.png
-└── README.md
-
-## 🎯 How to Play
-
-1. Click on Rock, Paper, or Scissors buttons (or use keyboard shortcuts)
-2. Computer randomly selects its move
-3. Game determines winner and updates score
-4. Use Auto-play to watch automated games
-5. Reset score when needed (with confirmation)
-
-## 📱 Responsive Design
-
-- **Desktop**: Full layout with hover effects
-- **Tablet**: Adjusted button sizes and fonts
-- **Mobile**: Stacked layout and touch-friendly buttons
-
+## Deploy to GitHub Pages
+1. Replace the old files in the repository with these, including `.github/`.
+2. In **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**.
+3. Push to `main`.
