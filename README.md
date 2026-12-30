@@ -29,8 +29,3 @@ npm run build   # output in dist/
 ```
 The camera only works on `https://` or `localhost`. The gesture model is downloaded from Google
 the first time gesture mode is turned on.
-
-## Deploy to GitHub Pages
-1. Replace the old files in the repository with these, including `.github/`.
-2. In **Settings → Pages → Build and deployment**, set **Source** to **GitHub Actions**.
-3. Push to `main`.
